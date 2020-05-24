@@ -5,5 +5,5 @@ Menu:
 * [Wireframe]()
 * [Topografia e cores]()
 * [Fluxos do sistema]()
-* [Estrutura do banco]()
+* [Estrutura do banco](https://github.com/Alessandra-Nastassja/PROJECT-WEARISM/wiki/Estrutura-do-banco)
 
