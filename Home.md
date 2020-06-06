@@ -2,7 +2,7 @@ _Documentação do projeto Wearism_
 
 Menu:
 
-* [Wireframe]()
+* [Wireframe](https://github.com/Alessandra-Nastassja/PROJECT-WEARISM/wiki/Wireframe)
 * [Topografia e cores]()
 * [Fluxos do sistema]()
 * [Estrutura do banco](https://github.com/Alessandra-Nastassja/PROJECT-WEARISM/wiki/Estrutura-do-banco)
